@@ -1,0 +1,8 @@
+# Reglages du jeu
+WIDTH = 600
+HEIGHT = 400
+FPS = 60
+WHITE = (255, 255, 255)
+BLUE = (40, 100, 220)
+PLAYER_SIZE = 40
+SPEED = 4
